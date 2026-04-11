@@ -57,17 +57,16 @@ public class Conversor {
                 int minuto = Integer.parseInt(partes[1]);
                 int segundo = Integer.parseInt(partes[2]);
 
-                String periodo = "";// peridoo
+                String periodo = "";
 
-                for (int i = 13; i <= 23; i++) {// foda
-
+                for (int i = 13; i <= 23; i++) {
                     if (hora == i) {
                         hora -= 12;
                         periodo = "PM";
                     }
                 }
                 if (hora == 12) {
-                    periodo = "PM";// bug de merda
+                    periodo = "PM";
                 }
 
                 if (hora == 0) {
